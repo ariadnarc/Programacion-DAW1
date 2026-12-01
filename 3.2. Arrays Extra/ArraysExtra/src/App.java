@@ -19,6 +19,7 @@ public class App {
         ejercicios.put(8, App::ejercicio8);
         ejercicios.put(9, App::ejercicio9);
         ejercicios.put(10, App::ejercicio10);
+        ejercicios.put(11, App::ejprueba);
 
         boolean running = true;
 
@@ -104,6 +105,22 @@ public class App {
 
     }
 
+    public static void ejprueba(){
+        System.out.println("Introduzca un número entero");
+        int n = sc.nextInt();
+        sc.nextLine();
+
+        int cont = 0;
+
+        for (int i = 1; i < n; i++){
+            if(n % i == 0){
+                cont += i;
+            }
+        }
+
+        if(cont == n) System.out.println("El número es un número perfecto.");
+        else System.out.println("No es un número perfecto");
+    }
     // --- METODOS AUXILIARES ---
 
     public static int auxLeerInt(){
