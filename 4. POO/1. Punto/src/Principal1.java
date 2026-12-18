@@ -1,4 +1,4 @@
-public class App {
+public class Principal1 {
     public static void main(String[] args) throws Exception {
 
         //Forma de instanciar objeto con constructora con parametros
